@@ -1,0 +1,10 @@
+channel,loan_size,cases,rework_cases,rework_rate,avg_cycle_days,approval_rate,rework_rank
+Broker,Large,253,83,0.328,8.2,0.758,1
+Broker,Medium,1881,517,0.275,5.5,0.766,2
+Branch,Large,382,96,0.251,7.8,0.7,3
+Broker,Small,1000,231,0.231,4.5,0.768,4
+Online,Large,515,116,0.225,6.4,0.731,5
+Branch,Medium,2255,357,0.158,4.9,0.767,6
+Online,Medium,3499,490,0.14,4.0,0.785,7
+Branch,Small,1238,173,0.14,4.2,0.794,8
+Online,Small,1977,145,0.073,3.1,0.798,9

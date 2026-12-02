@@ -1,0 +1,5 @@
+scenario,mean_cycle_days,ci95_low,ci95_high,p90_cycle_days,approval_rate,cycle_time_reduction_pct,approval_rate_change_pts
+Baseline (today),4.592,4.579,4.604,8.639,0.776,0.0,0.0
+A: Broker document checklist (-50% broker rework),4.391,4.38,4.402,7.919,0.78,0.044,0.41
+B: Faster customer replies (-33% wait for info),4.368,4.359,4.377,7.814,0.776,0.049,-0.05
+A + B combined,4.214,4.205,4.223,7.329,0.78,0.082,0.36

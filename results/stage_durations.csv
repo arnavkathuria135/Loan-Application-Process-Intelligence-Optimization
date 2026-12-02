@@ -1,0 +1,11 @@
+activity,next_activity,times_seen,avg_hours,max_hours
+Application Submitted,Document Check,12977,13.2,175.8
+Document Check,Credit Check,12960,12.0,103.5
+Credit Check,Underwriting Review,12940,25.0,175.8
+Underwriting Review,Loan Approved,9966,34.5,344.3
+Loan Approved,Loan Disbursed,9933,28.7,222.7
+Underwriting Review,Loan Rejected,2725,35.0,253.8
+Underwriting Review,Request Additional Info,2408,36.8,348.5
+Request Additional Info,Info Received,2224,92.9,935.9
+Info Received,Underwriting Review,2221,9.3,58.7
+Request Additional Info,Application Withdrawn,161,106.1,392.9

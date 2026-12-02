@@ -1,0 +1,8 @@
+metric,real,simulated,pct_diff
+mean cycle days,4.624,4.564,-0.013
+median,3.571,3.544,-0.0074
+75th pct,5.3,5.284,-0.003
+90th pct,8.681,8.513,-0.0194
+95th pct,11.151,11.011,-0.0126
+approval rate,0.776,0.775,-0.0012
+rework share,0.172,0.172,-0.0007

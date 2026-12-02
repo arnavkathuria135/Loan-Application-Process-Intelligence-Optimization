@@ -1,0 +1,16 @@
+path,cases,share,has_rework_loop
+Application Submitted > Document Check > Credit Check > Underwriting Review > Loan Approved > Loan Disbursed,8528,0.656,False
+Application Submitted > Document Check > Credit Check > Underwriting Review > Loan Rejected,2126,0.1635,False
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Loan Approved > Loan Disbursed,1303,0.1002,True
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Loan Rejected,531,0.0408,True
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Application Withdrawn,148,0.0114,True
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Loan Approved > Loan Disbursed,96,0.0074,True
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Loan Rejected,62,0.0048,True
+Application Submitted > Document Check > Credit Check > Underwriting Review,52,0.004,False
+Application Submitted > Document Check > Credit Check > Underwriting Review > Loan Approved,26,0.002,False
+Application Submitted,23,0.0018,False
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info,22,0.0017,True
+Application Submitted > Document Check > Credit Check,20,0.0015,False
+Application Submitted > Document Check,17,0.0013,False
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review > Request Additional Info > Application Withdrawn,13,0.001,True
+Application Submitted > Document Check > Credit Check > Underwriting Review > Request Additional Info > Info Received > Underwriting Review,8,0.0006,True

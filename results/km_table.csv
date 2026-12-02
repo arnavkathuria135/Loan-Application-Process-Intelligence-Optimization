@@ -1,0 +1,17 @@
+group,day,share_still_waiting,share_approved_by_day
+No rework,1,0.999,0.001
+No rework,2,0.921,0.079
+No rework,3,0.642,0.358
+No rework,5,0.196,0.804
+No rework,7,0.06,0.94
+No rework,10,0.013,0.987
+No rework,14,0.003,0.997
+No rework,21,0.0,1.0
+With rework,1,1.0,0.0
+With rework,2,1.0,0.0
+With rework,3,1.0,0.0
+With rework,5,0.972,0.028
+With rework,7,0.846,0.154
+With rework,10,0.532,0.468
+With rework,14,0.272,0.728
+With rework,21,0.085,0.915

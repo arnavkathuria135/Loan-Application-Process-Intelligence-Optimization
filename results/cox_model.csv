@@ -1,0 +1,5 @@
+variable,coef,hazard_ratio,hr_lower95,hr_upper95,p_value
+rework_count,-2.2568,0.1047,0.0978,0.1121,0.0
+log_amount,-0.3527,0.7028,0.688,0.7179,0.0
+channel_Broker,0.1944,1.2146,1.1501,1.2828,0.0
+channel_Online,0.521,1.6837,1.6072,1.7639,0.0

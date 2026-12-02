@@ -1,0 +1,13 @@
+{
+  "total_cases": 13000,
+  "rework_cases": 2208,
+  "rework_share": 0.1698,
+  "distinct_variants": 22,
+  "top10_variants_coverage": 0.9919,
+  "km_median_days_to_approval": {
+    "No rework": 3.48,
+    "With rework": 10.36
+  },
+  "logrank_p": 0.0,
+  "rework_hazard_ratio": 0.1047
+}
